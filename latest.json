@@ -4,11 +4,13 @@
   "notes": "الإصدار الأول من CartoonK:\n• تصميم كرتوني جديد بألوان لكل قسم وعالم.\n• الوصول السريع لأي حلقة: مجموعات وزر «اذهب إلى رقم» وأرقام الريموت.\n• مشغّل كرتوني جديد، وزر الرجوع يخفي أزرار المشغّل أولًا.\n• التحقق من التحديثات من داخل التطبيق.",
   "apks": {
     "arm64-v8a": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.0.0/CartoonK-1.0.0-arm64.apk",
-    "x86_64": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.0.0/CartoonK-1.0.0-x86_64.apk"
+    "x86_64": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.0.0/CartoonK-1.0.0-x86_64.apk",
+    "armeabi-v7a": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.0.0/CartoonK-1.0.0-armv7.apk"
   },
   "sizes": {
     "arm64-v8a": 103818787,
-    "x86_64": 109235883
+    "x86_64": 109235883,
+    "armeabi-v7a": 101580627
   },
   "apk": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.0.0/CartoonK-1.0.0-arm64.apk",
   "size": 103818787
