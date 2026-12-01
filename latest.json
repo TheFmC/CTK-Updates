@@ -1,29 +1,29 @@
 {
-  "version": "1.1.0",
-  "versionCode": 12,
-  "notes": "تفعيل أول استخدام برمز خاص بالجهاز حتى والبي سي مطفأ، ثم مزامنة السجل والصلاحيات عند عودة الاتصال. إضافة Universal مع الحفاظ على التصميم وبيانات المستخدم.",
+  "version": "1.1.1",
+  "versionCode": 13,
+  "notes": "الدخول بالاسم ورمز التطبيق الموحد مرة واحدة حتى والبي سي مطفأ، دون رمز طويل لكل جهاز. تسجيل ومزامنة تلقائيان عند عودة الاتصال، مع الحفاظ على القيود والجلسات والتصميم.",
   "apks": {
-    "arm64-v8a": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.0/CartoonK-1.1.0-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.0/CartoonK-1.1.0-armeabi-v7a.apk",
-    "x86_64": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.0/CartoonK-1.1.0-x86_64.apk",
-    "universal": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.0/CartoonK-1.1.0-universal.apk",
-    "x86": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.0/CartoonK-1.1.0-universal.apk"
+    "arm64-v8a": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.1/CartoonK-1.1.1-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.1/CartoonK-1.1.1-armeabi-v7a.apk",
+    "x86_64": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.1/CartoonK-1.1.1-x86_64.apk",
+    "universal": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.1/CartoonK-1.1.1-universal.apk",
+    "x86": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.1/CartoonK-1.1.1-universal.apk"
   },
   "sizes": {
-    "arm64-v8a": 103824317,
-    "armeabi-v7a": 101586157,
-    "x86_64": 109241413,
-    "universal": 318677030,
-    "x86": 318677030
+    "arm64-v8a": 103826312,
+    "armeabi-v7a": 101588152,
+    "x86_64": 109243412,
+    "universal": 318679025,
+    "x86": 318679025
   },
   "sha256": {
-    "arm64-v8a": "64fb0d3994af8f9a8c62a26c51419ea046f231ff3bcd781e55a4d97b11f1f82e",
-    "armeabi-v7a": "4dd1e3197890ae589099cd0eb3169979aced5a2c8c28451306226b7cd46774d7",
-    "x86_64": "eb74ceed35f2ec11b74fe17ff6ad01db58dd5b8d4992fe3eb3bd7dd1bbae79a2",
-    "universal": "d0064c699cade47d2eeab6b0e1d8109e10b0a293c92101de2f9231e3a432b32b",
-    "x86": "d0064c699cade47d2eeab6b0e1d8109e10b0a293c92101de2f9231e3a432b32b"
+    "arm64-v8a": "c1d04bb6e7db042448737e068fd1cc829f36af0a03f40314bbb035c6a3333e51",
+    "armeabi-v7a": "b47c8321fb21e855a93af9ed722659781c2cea3a5c08974737f39d86d44508da",
+    "x86_64": "88d1ac333a31c8059a4942adff971cf601ad29afafd3edc81612a6bdfdec09aa",
+    "universal": "27c1a24e893faaf24c0d26a8da64b33abf0618bcf658e778ed7d1dd596a2ce07",
+    "x86": "27c1a24e893faaf24c0d26a8da64b33abf0618bcf658e778ed7d1dd596a2ce07"
   },
-  "sourceCommit": "57dac71111bff77db38319f9f5b35c06c1dd507e",
-  "apk": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.0/CartoonK-1.1.0-universal.apk",
-  "size": 318677030
+  "sourceCommit": "e31c07b660c4c42f198163fd1187aaa663680724",
+  "apk": "https://github.com/TheFmC/CTK-Updates/releases/download/v1.1.1/CartoonK-1.1.1-universal.apk",
+  "size": 318679025
 }
